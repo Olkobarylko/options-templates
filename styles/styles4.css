@@ -1,0 +1,64 @@
+:root {
+    /* Palette 1 */
+    --color-primary-light: #f4f2e8;
+    --color-secondary-dark: #262322;
+    --color-accent-orange: #f55107;
+
+    /* Palette 2 */
+    --color2-primary-light: #ffffff;
+    --color2-secondary-green: #007348;
+    --color2-accent-peach: #ffe6b5;
+
+    /* Palette 3 */
+    --color3-primary-light: #ffffff;
+    --color3-secondary-blue: #3a6abb;
+    --color3-accent-grey: #f7f7f7;
+
+    /* Palette 4  */
+    --color4-space-purple: #140530;
+    --color4-lunar-purple: #5b36e5;
+    --color4-tan: #f0e4d4;
+    --color4-space-grey: #f1f1f1;
+
+    /* Palette 5  */
+    --color5-green1: #b1f443;
+    --color5-green2: #9ebb50;
+    --color5-green3: #73833d;
+
+    --color5-red1: #fe3924;
+    --color5-red2: #be3e2b;
+    --color5-red3: #882926;
+}
+
+
+body.option4 {
+    font-family: "Montserrat", sans-serif;
+    font-style: normal;
+    font-display: swap;
+    font-weight: 400;
+    background: var(--color4-tan);
+    color: var(--color4-space-purple);
+}
+
+span {
+  color: var(--color4-lunar-purple);
+}
+.button {
+    background: var(--color5-green2);
+    color: var(--color4-space-grey);
+    transition: all .3s ease;
+}
+.button:hover {
+    background: var(--color5-green3);
+}
+
+
+.cards__item {
+    background: #fff;
+    border-color: var(--color4-space-grey);
+}
+
+p {
+    font-family: "Lato",sans-serif;
+}
+
